@@ -62,7 +62,7 @@ Server runs at `http://localhost:5000`
 | GET | `/api/v1/sync/status` | Check sync status |
 
 ## 👤 Author
-**Jai Shankar** — Final Year Engineering Project, 2026
+**Jai Shankar** —  Project, 2026
 
 ## 📄 License
 MIT
