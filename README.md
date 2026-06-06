@@ -25,6 +25,7 @@ src/
 └── app.js                   # Express app entry point
 ```
 
+See [edubridge-client](https://github.com/Jai-Shankar1033/edubridge-client) for the full Frontend part
 ## ⚙️ Setup
 
 ### 1. Clone & Install
